@@ -1,3 +1,5 @@
+## [6.0.3](https://github.com/sebbo2002/action-template-updater/compare/v6.0.2...v6.0.3) (2026-12-17)
+
 ## [6.0.2](https://github.com/sebbo2002/action-template-updater/compare/v6.0.1...v6.0.2) (2026-11-18)
 
 ### Bug Fixes
